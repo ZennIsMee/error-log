@@ -1,0 +1,100 @@
+2025-10-22T11:43:25.000000000Z [info] Starting Container
+2025-10-22T11:43:27.338334819Z [error] Traceback (most recent call last):
+2025-10-22T11:43:27.338341349Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:27.338347351Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:27.338354428Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:27.338360723Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:27.338367136Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:27.338374806Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:27.338381579Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:27.338388767Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:28.467455236Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:28.467472408Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:28.467481879Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:28.467545373Z [error] Traceback (most recent call last):
+2025-10-22T11:43:28.467554915Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:28.467575735Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:28.467584913Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:28.467594888Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:28.467616306Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:30.623425758Z [error] Traceback (most recent call last):
+2025-10-22T11:43:30.623427809Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:30.623444016Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:30.623455126Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:30.623465189Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:30.623478287Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:30.623487194Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:30.623496114Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:30.623520955Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:32.861234261Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:32.861247385Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:32.861279857Z [error] Traceback (most recent call last):
+2025-10-22T11:43:32.861292055Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:32.861300081Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:32.861307912Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:32.861314640Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:32.861323685Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:32.861331634Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:34.909649659Z [error] Traceback (most recent call last):
+2025-10-22T11:43:34.909657051Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:34.909662249Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:34.909667281Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:34.909673661Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:34.909678492Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:34.909683082Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:34.909688049Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:34.909692727Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:36.893867854Z [error] Traceback (most recent call last):
+2025-10-22T11:43:36.893872236Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:36.893876553Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:36.893880770Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:36.893886405Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:36.893891628Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:36.893898689Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:36.893904313Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:36.893909330Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:38.891984360Z [error] Traceback (most recent call last):
+2025-10-22T11:43:38.893693146Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:38.893700138Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:38.893704899Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:38.893709275Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:38.893713606Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:38.893717908Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:38.893722068Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:38.893725817Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:40.916174147Z [error] Traceback (most recent call last):
+2025-10-22T11:43:40.916181885Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:40.916189156Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:40.916200972Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:40.916212202Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:40.916220818Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:40.916231543Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:40.916239886Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:40.916248129Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:43.434955300Z [error] Traceback (most recent call last):
+2025-10-22T11:43:43.434961246Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:43.434967420Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:43.434975540Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:43.434982844Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:43.434990039Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:43.434996054Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:43.435001967Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:43.435008027Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:45.344313505Z [error] Traceback (most recent call last):
+2025-10-22T11:43:45.344320371Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:45.344326696Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:45.344332491Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:45.344342249Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:45.344348719Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:45.344355597Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:45.344364380Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:45.344374200Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-10-22T11:43:47.376802646Z [error] Traceback (most recent call last):
+2025-10-22T11:43:47.376809267Z [error]   File "/app/mainbot.py", line 61, in <module>
+2025-10-22T11:43:47.376816633Z [error]     app = ApplicationBuilder().token(BOT_TOKEN).build()
+2025-10-22T11:43:47.376823452Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 298, in build
+2025-10-22T11:43:47.376830093Z [error]     updater = Updater(bot=bot, update_queue=update_queue)
+2025-10-22T11:43:47.376837521Z [error]   File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_updater.py", line 125, in __init__
+2025-10-22T11:43:47.376845525Z [error]     self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+2025-10-22T11:43:47.376852103Z [error]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22T11:43:47.376858413Z [error] AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
